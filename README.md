@@ -61,3 +61,7 @@ npm test
 | `test/test.js` | Chromium'da uçtan uca test |
 
 Bu proje Google ile bağlantılı değildir.
+
+## Lisans
+
+[MIT](LICENSE)
