@@ -1,6 +1,6 @@
 # Sağ Tık Aç
 
-Sağ tıklamayı, metin seçmeyi ve kopyalamayı engelleyen sitelerde bu engelleri kaldıran küçük bir Chrome eklentisi (Manifest V3).
+Sağ tıklamayı, metin seçmeyi ve kopyalamayı engelleyen sitelerde bu engelleri kaldıran küçük bir Chrome ve Microsoft Edge eklentisi (Manifest V3).
 
 ![Sağ tıklamayı engelleyen bir sayfada eklenti açıkken menü](docs/ekran.png)
 
@@ -14,16 +14,16 @@ Sağ tıklamayı, metin seçmeyi ve kopyalamayı engelleyen sitelerde bu engelle
 
 ## Kurulum
 
-Chrome 111 veya üstü gerekir.
+Chrome veya Edge 111 ve üstü gerekir.
 
 1. Bu sayfada **Code → Download ZIP** ile indirip bir klasöre çıkarın (veya depoyu klonlayın).
-2. `chrome://extensions` adresini açın, **Geliştirici modu**nu etkinleştirin.
+2. `chrome://extensions` (Edge'de `edge://extensions`) adresini açın, **Geliştirici modu**nu etkinleştirin.
 3. **Paketlenmemiş öğe yükle**ye basıp `manifest.json` dosyasının bulunduğu klasörü seçin.
 4. Yapboz simgesinden eklentiyi araç çubuğuna sabitleyin.
 
 ## Kullanım
 
-Engelleyen sitede eklentinin simgesine tıklayın. Chrome o site için izin sorar:
+Engelleyen sitede eklentinin simgesine tıklayın. Tarayıcı o site için izin sorar:
 
 | Simgede | Anlamı |
 | --- | --- |
@@ -51,6 +51,7 @@ Kapatmak için simgeye tekrar tıklayın; sitenin izni de silinir.
 npm install
 npx playwright install chromium
 npm test
+npm run build   # dist/sag-tik-ac.zip (mağaza paketi)
 ```
 
 | Dosya | Görevi |
@@ -58,9 +59,15 @@ npm test
 | `background.js` | Simge tıklaması, site izinleri, betik kaydı |
 | `unlock.js` | Sitenin engelleyici olay dinleyicilerini durdurur |
 | `unlock.css` | Metin seçmeyi açar |
+| `_locales/` | Ad ve açıklama metinleri |
+| `store/edge/` | Edge mağaza başvurusunun metinleri ve görselleri |
 | `test/test.js` | Chromium'da uçtan uca test |
 
-Bu proje Google ile bağlantılı değildir.
+## Gizlilik
+
+Eklenti veri toplamaz. Ayrıntılar: [PRIVACY.md](PRIVACY.md)
+
+Bu proje Google veya Microsoft ile bağlantılı değildir.
 
 ## Lisans
 

@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "Sağ Tık Aç" },
+  "extensionDescription": { "message": "Sağ tıklamayı, metin seçmeyi ve kopyalamayı engelleyen sitelerde bu engelleri kaldırır." },
+  "actionTitle": { "message": "Bu sitede sağ tıklamayı aç / kapat" }
+}

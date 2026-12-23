@@ -1,12 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Sağ Tık Aç",
+  "name": "__MSG_extensionName__",
   "version": "1.0.0",
-  "description": "Sağ tıklamayı, metin seçmeyi ve kopyalamayı engelleyen sitelerde bu engelleri kaldırır.",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "tr",
   "minimum_chrome_version": "111",
   "permissions": ["activeTab", "scripting"],
   "optional_host_permissions": ["http://*/*", "https://*/*"],
   "background": { "service_worker": "background.js" },
-  "action": { "default_title": "Bu sitede sağ tıklamayı aç / kapat" },
+  "action": { "default_title": "__MSG_actionTitle__" },
   "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
 }

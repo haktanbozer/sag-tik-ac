@@ -40,7 +40,7 @@ const all = (v) => ({ contextmenu: v, selectstart: v, copy: v, ctrlC: v, selecti
 
 (async () => {
   const ext = fs.mkdtempSync(path.join(os.tmpdir(), "sag-tik-ac-"));
-  for (const f of ["manifest.json", "background.js", "unlock.js", "unlock.css", "icons"]) {
+  for (const f of ["manifest.json", "background.js", "unlock.js", "unlock.css", "icons", "_locales"]) {
     fs.cpSync(path.join(root, f), path.join(ext, f), { recursive: true });
   }
   const manifestPath = path.join(ext, "manifest.json");
@@ -55,7 +55,8 @@ const all = (v) => ({ contextmenu: v, selectstart: v, copy: v, ctrlC: v, selecti
   await new Promise((r) => server.listen(0, r));
   const url = `http://localhost:${server.address().port}/`;
   const context = await chromium.launchPersistentContext("", {
-    channel: "chromium",
+    // Başka bir tarayıcıda denemek için: BROWSER_PATH=/yol/msedge npm test
+    ...(process.env.BROWSER_PATH ? { executablePath: process.env.BROWSER_PATH } : { channel: "chromium" }),
     args: [`--disable-extensions-except=${ext}`, `--load-extension=${ext}`],
   });
 
