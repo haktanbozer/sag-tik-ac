@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "test": "node test/test.js",
-    "build": "mkdir -p dist && rm -f dist/sag-tik-ac.zip && zip -qr dist/sag-tik-ac.zip manifest.json background.js unlock.js unlock.css icons _locales"
+    "build": "mkdir -p indir && rm -f indir/sag-tik-ac.zip && zip -qr indir/sag-tik-ac.zip manifest.json background.js unlock.js unlock.css icons _locales"
   },
   "devDependencies": { "playwright": "^1.50.0" }
 }

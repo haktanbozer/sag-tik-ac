@@ -4,7 +4,7 @@ Başvuru: https://partner.microsoft.com/dashboard/microsoftedge → **Create new
 
 ## Packages
 
-`npm run build` ile oluşan `dist/sag-tik-ac.zip` dosyasını yükleyin.
+`npm run build` ile oluşan `indir/sag-tik-ac.zip` dosyasını yükleyin.
 
 ## Availability
 
